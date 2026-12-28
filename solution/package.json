@@ -1,0 +1,13 @@
+{
+  "name": "inventory-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "React + Node inventory dashboard (deployment troubleshooting task)",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "npm --prefix client run build",
+    "start": "node server/server.js"
+  }
+}
